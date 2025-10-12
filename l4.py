@@ -212,7 +212,7 @@ Scanned Ports: 25565, 25566, 25567, 25568, 25569, 25570
         status_msg = await update.message.reply_text("Starting attack...")
         
         try:
-            cmd = ['python', 'START.PY', method, ip, str(port), str(threads), str(duration)]
+            cmd = ['python3', 'START.PY', method, ip, str(port), str(threads), str(duration)]
             
             def run_attack():
                 try:
